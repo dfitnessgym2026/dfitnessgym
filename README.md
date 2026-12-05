@@ -1,2 +1,1 @@
-# dfitnessgym
-D-Fitness-Gym
+D Fitness Gym website refresh. Open index.html or deploy this folder to Vercel/static hosting. Real gym photographs are in /images. Membership totals retained: 1 month ₹1,300; 3 months ₹2,600; 6 months ₹4,400; 1 year ₹7,500. One-time admission ₹500; monthly fee ₹800.
